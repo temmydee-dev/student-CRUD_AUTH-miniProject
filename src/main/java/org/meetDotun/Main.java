@@ -19,11 +19,11 @@ public class Main {
 
         try (Connection connect = getConnection()) {
             // testing that database is listening to this program
-//            System.out.println("Connected to SQL Server: " + connect.getMetaData().getDatabaseProductName());
-//            System.out.println("Driver: " + connect.getMetaData().getDriverName());
+            System.out.println("Connected to SQL Server: " + connect.getMetaData().getDatabaseProductName());
+            System.out.println("Driver: " + connect.getMetaData().getDriverName());
 
-            System.out.println("Connecting..");
-            Thread.sleep(2000);
+//            System.out.println("Connecting..");
+//            Thread.sleep(2000);
 
             // formatted message to handling creating of new users
 //            for (int i = 1; i < 3; i++){
@@ -58,10 +58,10 @@ public class Main {
 //            repoObject.printAllUsers();
 
             // handling our newly created register method
-            boolean insertRegister =
-            authObject.register("eniola wole", "eniolawole@gmail.com", "test@123");
-
-            System.out.println(insertRegister);
+//            boolean insertRegister =
+//            authObject.register("eniola wole", "eniolawole@gmail.com", "test@123");
+//
+//            System.out.println(insertRegister);
 
             //search for user per email
 //            System.out.print("Enter a valid email: ");
