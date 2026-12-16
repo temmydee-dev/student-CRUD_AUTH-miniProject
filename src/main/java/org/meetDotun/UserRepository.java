@@ -5,12 +5,17 @@ import java.util.Scanner;
 
 public class UserRepository {
 
+    /**
+     *
+     * @param fullName
+     * @param email
+     * @param passwordHash
+     * @return
+     * @throws SQLException
+     */
 //    CREATE: new user using PreparedStatement
     public int createUser (String fullName, String email, String passwordHash) throws SQLException {
-        String sql = """
-                INSERT INTO users (fullName, email, passwordHash)
-                VALUES (?, ?, ?)
-                """;
+        String sql = "INSERT INTO users (fullName, email, passwordHash)      VALUES (?, ?, ?)        ";
 
         try(Connection connect  = DbConnectionTest.getConnection();
             PreparedStatement prepState = connect.prepareStatement(sql)) {
